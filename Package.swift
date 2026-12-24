@@ -12,13 +12,13 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/topon-packages/TPNiOS_SPM.git", from: "6.5.60"),
-        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", exact: "8.4.0-release.8")
+        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", exact: "8.5.0-release.6")
     ],
     targets: [
         .binaryTarget(
             name: "AnyThinkPangleAdapter",
-            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkPangleAdapter/8040008.2.10/AnyThinkPangleAdapter-8040008.2.10.zip",
-            checksum: "f32b7f0abeade23f54d927ef9d5b69aabf07ba9ed0bd0b6c4d82ef69e6c80ac0"
+            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkPangleAdapter/8050006.2.0/AnyThinkPangleAdapter-8050006.2.0.zip",
+            checksum: "3f77fbabec54dde242a8e6180893e926f07bf20e84be3ecca2c6d9c83154ce98"
         ),
         .target(
             name: "TPNMediationPangleAdapterTarget",
